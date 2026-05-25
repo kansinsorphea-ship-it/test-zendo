@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box
+    }
+    .parent{
+        width: 200px;
+        
+    }
+    .btn{
+        width: 100%;
+        
+    }
+    .parent:hover .container{
+        height: 100px;
+    }
+    .container{
+        width: 100%;
+        height: 0;
+        background-color: rgba(28, 9, 9, 0.568);
+        border-radius: 2px;
+        overflow: hidden;
+        transition:all 0.5s  ease-in-out;
+           
+    }
+    .control{
+        width: 100%;
+        height: 100px;
+        margin-top: 3px;
+    }
+    
+</style>
+<body>
+    <div class="parent">
+        <button class="btn">Slect Option</button>
+        <div class="container">
+            <div class="control">
+                <a href="">YouTube</a><br>
+                <a href="">Facebook</a><br>
+                <a href="">TikTok</a><br>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
